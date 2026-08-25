@@ -216,3 +216,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Project-specific additions ---
+
+# Reference-only material (Google AI Studio export), explicitly excluded
+reference-blog-factory/
+
+# Frontend (Node) -- not covered by the Python template above
+frontend/node_modules/
+node_modules/
+*.local
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Never push these design/context reference docs
+/Design.md
+/CONTEXT.md
